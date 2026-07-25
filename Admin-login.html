@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login - AutoWash Pro Internal Portal</title>
+  <!-- Google Fonts & FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <!-- Navigation Bar (Member 1 Foundation) -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-car-wash"></i></div>
+        AutoWash<span>Pro</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Wash Services</a></li>
+        <li><a href="booking.html" class="nav-link">Book Wash</a></li>
+        <li><a href="admin-dashboard.html" class="nav-link">Admin View</a></li>
+        <li><a href="admin-login.html" class="nav-link active nav-cta">Admin Login</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+  <!-- Member 5: Admin Login Center -->
+  <main class="main-content">
+    <div class="admin-auth-wrapper">
+      <div class="auth-card">
+        <div class="auth-header">
+          <div class="auth-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+           <h1 class="auth-title">Admin Portal</h1>
+          <p class="auth-subtitle">Authorized staff access only. Enter your credentials.</p>
+        </div>
+        <form id="adminLoginForm" novalidate>
+          <!-- Username Field -->
+          <div class="form-group">
+            <label for="username" class="form-label">
+              Username <span class="required">*</span>
+            </label>
+            <div style="position: relative;">
+              <input 
+                type="text" 
+                id="username" 
+                class="form-control" 
+                placeholder="e.g., admin" 
+                autocomplete="username"
+              >
+            </div>
+            <!-- Member 5 Red Error Message -->
+            <div id="usernameError" class="error-feedback"></div>
+          </div>
+          <!-- Password Field -->
+          <div class="form-group">
+            <label for="password" class="form-label">
+              Password <span class="required">*</span>
+            </label>
+            <div style="position: relative;">
+              <input 
+                type="password" 
+                id="password" 
+                class="form-control" 
+                placeholder="••••••••" 
+                autocomplete="current-password">
+                </div>
+            <!-- Member 5 Red Error Message -->
+            <div id="passwordError" class="error-feedback"></div>
+          </div>
+          <!-- Quick Test Credentials Hint -->
+          <div style="background: rgba(14, 165, 233, 0.08); border: 1px dashed rgba(14, 165, 233, 0.3); padding: 0.75rem 1rem; border-radius: var(--radius-md); font-size: 0.8rem; color: var(--accent); margin-bottom: 1.5rem;">
+            <i class="fa-solid fa-circle-info"></i> <strong>Demo Credentials:</strong><br>
+            Username: <code>admin</code> | Password: <code>admin123</code>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.9rem;">
+            <i class="fa-solid fa-right-to-bracket"></i> Authenticate & Login
+          </button>
+        </form>
+        <div style="text-align: center; margin-top: 1.5rem; font-size: 0.85rem;">
+          <a href="index.html" style="color: var(--text-muted);">
+            <i class="fa-solid fa-arrow-left"></i> Return to Customer Site
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- Global Footer -->
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>&copy; 2026 AutoWash Pro Internal System. Member 5 Task - Admin Portal & Service Management.</p>
+    </div>
+  </footer>
+  <!-- External JS Scripts -->
+  <script src="js/main.js"></script>
+  <script src="Adminlogin.js"></script>
+</body>
+</html>

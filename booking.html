@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Wash - AutoWash Pro</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/Admin.css">
+  <style>
+    .booking-wrapper {
+      max-width: 760px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+    .booking-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-xl);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-md);
+    }
+    .booking-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-car-wash"></i></div>
+        AutoWash<span>Pro</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Wash Services</a></li>
+        <li><a href="booking.html" class="nav-link active nav-cta">Book Wash</a></li>
+        <li><a href="admin-dashboard.html" class="nav-link">Admin Dashboard</a></li>
+        <li><a href="admin-login.html" class="nav-link">Admin Login</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+         <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+  <!-- Member 2: Customer Booking Form -->
+  <main class="main-content">
+    <div class="booking-wrapper">
+      <div class="booking-card">
+        <div class="booking-header">
+          <div class="badge badge-primary" style="margin-bottom: 0.5rem;">Fast Line Reservation</div>
+          <h2>Schedule Your Car Wash</h2>
+          <p style="color: var(--text-muted);">Fill in your details below to confirm your appointment time slot.</p>
+        </div>
+        <form id="customerBookingForm" novalidate>
+          <!-- Customer Personal Details -->
+          <div class="form-group">
+            <label for="customerName" class="form-label">Full Name <span class="required">*</span></label>
+            <input type="text" id="customerName" class="form-control" placeholder="e.g. John Doe">
+            <div id="nameError" class="error-feedback"></div>
+          </div>  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label for="customerEmail" class="form-label">Email Address <span class="required">*</span></label>
+              <input type="email" id="customerEmail" class="form-control" placeholder="john@example.com">
+              <div id="emailError" class="error-feedback"></div>
+            </div>
+            <div class="form-group">
+              <label for="customerPhone" class="form-label">Phone Number (Digits only) <span class="required">*</span></label>
+              <input type="tel" id="customerPhone" class="form-control" placeholder="5551234567">
+              <div id="phoneError" class="error-feedback"></div>
+            </div>
+          </div><!-- Service Selection & Vehicle Type -->
+          <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label for="bookingService" class="form-label">Wash Package <span class="required">*</span></label>
+              <select id="bookingService" class="form-control">
+                <!-- Dynamically loaded -->
+              </select>
+              <div id="serviceError" class="error-feedback"></div>
+            </div>
+            <div class="form-group">
+              <label for="vehicleType" class="form-label">Vehicle Category</label>
+              <select id="vehicleType" class="form-control">
+                <option value="Sedan">Sedan / Coupe</option>
+                <option value="SUV">SUV / Crossover</option>
+                <option value="Truck">Truck / Pickup</option>
+                <option value="Van">Minivan / Luxury</option>
+              </select>
+            </div>
+          </div>
+          <!-- Date & Time Selection -->
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label for="bookingDate" class="form-label">Preferred Date <span class="required">*</span></label>
+              <input type="date" id="bookingDate" class="form-control">
+              <div id="dateError" class="error-feedback"></div>
+            </div>
+            <div class="form-group">
+              <label for="bookingTime" class="form-label">Time Slot <span class="required">*</span></label>
+              <input type="time" id="bookingTime" class="form-control">
+              <div id="timeError" class="error-feedback"></div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem; padding: 0.9rem;">
+            <i class="fa-solid fa-check-circle"></i> Confirm Wash Reservation
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>&copy; 2026 AutoWash Pro. Member 2 Task - Customer Booking Form & Validation.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
